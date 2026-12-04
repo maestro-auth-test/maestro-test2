@@ -5,17 +5,19 @@ This file should be imported by eng/Versions.props
 -->
 <Project>
   <PropertyGroup>
-    <!-- maestro-auth-test-maestro-test2 dependencies -->
+    <!-- maestro-auth-test-maestro-test1 dependencies -->
     <Bar99a03927PackageVersion>2.1.0</Bar99a03927PackageVersion>
     <Foo99a03927PackageVersion>1.1.0</Foo99a03927PackageVersion>
+    <!-- maestro-auth-test-maestro-test2 dependencies -->
     <Hamburger99a03927PackageVersion>4.1.0</Hamburger99a03927PackageVersion>
     <Pizza99a03927PackageVersion>3.1.0</Pizza99a03927PackageVersion>
   </PropertyGroup>
   <!--Property group for alternate package version names-->
   <PropertyGroup>
-    <!-- maestro-auth-test-maestro-test2 dependencies -->
+    <!-- maestro-auth-test-maestro-test1 dependencies -->
     <Bar99a03927Version>$(Bar99a03927PackageVersion)</Bar99a03927Version>
     <Foo99a03927Version>$(Foo99a03927PackageVersion)</Foo99a03927Version>
+    <!-- maestro-auth-test-maestro-test2 dependencies -->
     <Hamburger99a03927Version>$(Hamburger99a03927PackageVersion)</Hamburger99a03927Version>
     <Pizza99a03927Version>$(Pizza99a03927PackageVersion)</Pizza99a03927Version>
   </PropertyGroup>
