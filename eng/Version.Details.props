@@ -8,7 +8,7 @@ This file should be imported by eng/Versions.props
     <!-- maestro-auth-test-maestro-test1 dependencies -->
     <Bare9aae12bPackageVersion>2.1.0</Bare9aae12bPackageVersion>
     <Fooe9aae12bPackageVersion>1.1.0</Fooe9aae12bPackageVersion>
-    <!-- maestro-auth-test-maestro-test2 dependencies -->
+    <!-- maestro-auth-test-maestro-test3 dependencies -->
     <Hamburgere9aae12bPackageVersion>4.1.0</Hamburgere9aae12bPackageVersion>
     <Pizzae9aae12bPackageVersion>3.1.0</Pizzae9aae12bPackageVersion>
   </PropertyGroup>
@@ -17,7 +17,7 @@ This file should be imported by eng/Versions.props
     <!-- maestro-auth-test-maestro-test1 dependencies -->
     <Bare9aae12bVersion>$(Bare9aae12bPackageVersion)</Bare9aae12bVersion>
     <Fooe9aae12bVersion>$(Fooe9aae12bPackageVersion)</Fooe9aae12bVersion>
-    <!-- maestro-auth-test-maestro-test2 dependencies -->
+    <!-- maestro-auth-test-maestro-test3 dependencies -->
     <Hamburgere9aae12bVersion>$(Hamburgere9aae12bPackageVersion)</Hamburgere9aae12bVersion>
     <Pizzae9aae12bVersion>$(Pizzae9aae12bPackageVersion)</Pizzae9aae12bVersion>
   </PropertyGroup>
