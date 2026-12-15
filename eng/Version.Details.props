@@ -6,10 +6,11 @@ This file should be imported by eng/Versions.props
 <Project>
   <PropertyGroup>
     <!-- maestro-auth-test-maestro-test-vmr dependencies -->
-    <Buildb135c019PackageVersion>3.1.0</Buildb135c019PackageVersion>
+    <Buildb135c019PackageVersion>3.17.0</Buildb135c019PackageVersion>
     <MicrosoftDotNetArcadeSdkPackageVersion>1.1.0</MicrosoftDotNetArcadeSdkPackageVersion>
     <Pinnedb135c019PackageVersion>2.1.0</Pinnedb135c019PackageVersion>
     <RepoSideb135c019PackageVersion>1.17.0</RepoSideb135c019PackageVersion>
+    <VmrSideb135c019PackageVersion>2.17.0</VmrSideb135c019PackageVersion>
   </PropertyGroup>
   <!--Property group for alternate package version names-->
   <PropertyGroup>
@@ -18,5 +19,6 @@ This file should be imported by eng/Versions.props
     <MicrosoftDotNetArcadeSdkVersion>$(MicrosoftDotNetArcadeSdkPackageVersion)</MicrosoftDotNetArcadeSdkVersion>
     <Pinnedb135c019Version>$(Pinnedb135c019PackageVersion)</Pinnedb135c019Version>
     <RepoSideb135c019Version>$(RepoSideb135c019PackageVersion)</RepoSideb135c019Version>
+    <VmrSideb135c019Version>$(VmrSideb135c019PackageVersion)</VmrSideb135c019Version>
   </PropertyGroup>
 </Project>
