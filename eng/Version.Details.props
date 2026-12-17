@@ -6,8 +6,8 @@ This file should be imported by eng/Versions.props
 <Project>
   <PropertyGroup>
     <!-- maestro-auth-test-maestro-test1 dependencies -->
-    <Barb0cf0372PackageVersion>2.1.0</Barb0cf0372PackageVersion>
-    <Foob0cf0372PackageVersion>1.1.0</Foob0cf0372PackageVersion>
+    <Barb0cf0372PackageVersion>2.17.0</Barb0cf0372PackageVersion>
+    <Foob0cf0372PackageVersion>1.17.0</Foob0cf0372PackageVersion>
   </PropertyGroup>
   <!--Property group for alternate package version names-->
   <PropertyGroup>
