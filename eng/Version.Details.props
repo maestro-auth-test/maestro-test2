@@ -6,10 +6,11 @@ This file should be imported by eng/Versions.props
 <Project>
   <PropertyGroup>
     <!-- maestro-auth-test-maestro-test-vmr dependencies -->
-    <Builddbf364a5PackageVersion>3.1.0</Builddbf364a5PackageVersion>
+    <Builddbf364a5PackageVersion>3.17.0</Builddbf364a5PackageVersion>
     <MicrosoftDotNetArcadeSdkPackageVersion>1.1.0</MicrosoftDotNetArcadeSdkPackageVersion>
     <Pinneddbf364a5PackageVersion>2.1.0</Pinneddbf364a5PackageVersion>
     <RepoSidedbf364a5PackageVersion>1.17.0</RepoSidedbf364a5PackageVersion>
+    <VmrSidedbf364a5PackageVersion>2.17.0</VmrSidedbf364a5PackageVersion>
   </PropertyGroup>
   <!--Property group for alternate package version names-->
   <PropertyGroup>
@@ -18,5 +19,6 @@ This file should be imported by eng/Versions.props
     <MicrosoftDotNetArcadeSdkVersion>$(MicrosoftDotNetArcadeSdkPackageVersion)</MicrosoftDotNetArcadeSdkVersion>
     <Pinneddbf364a5Version>$(Pinneddbf364a5PackageVersion)</Pinneddbf364a5Version>
     <RepoSidedbf364a5Version>$(RepoSidedbf364a5PackageVersion)</RepoSidedbf364a5Version>
+    <VmrSidedbf364a5Version>$(VmrSidedbf364a5PackageVersion)</VmrSidedbf364a5Version>
   </PropertyGroup>
 </Project>
